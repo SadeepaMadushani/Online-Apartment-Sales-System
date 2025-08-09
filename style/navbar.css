@@ -1,0 +1,40 @@
+/* navigation bar main container */
+.navbar_main_container {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 1000;
+    background-color: rgb(255, 255, 255, 0.3);
+}
+
+/* navigation bar logo */
+.navbar_logo {
+    width: 35px;
+    padding: 0;
+}
+
+/* navigation bar sub container */
+.navbar_sub_container_1 {
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+}
+
+/* navigation bar lists*/
+.navbar_sub_container_1 > li {
+    width: max-content;
+    padding: 10px;
+    list-style: none;
+    margin-bottom: auto;
+    margin-top: auto;
+}
+
+/* navigation bar links*/
+.navbar_sub_container_1 > li > a {
+    text-decoration: none;
+}
+
+.navbar_sub_container_1 > li > a:hover{
+    text-decoration: underline;
+}

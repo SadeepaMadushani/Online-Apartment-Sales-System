@@ -1,0 +1,88 @@
+
+.signin_main {
+    height: 100vh;
+    width: 100%;
+    display: flex;
+    justify-content: center; /* center x*/
+    align-items: center; /* center y */
+}
+
+.signin_container {
+    display: flex;
+    width: auto;
+    border-radius: 10px;
+    padding: 30px;
+    background-color: white;
+    box-shadow: 1px 1px 10px 1px lightblue; /* horizontal shadow,vertical shadow, shadow , shadow size */
+
+}
+
+.signin_container > div {
+    height: 300px;
+    width: 300px;
+
+}
+
+.signin_box_1 {
+    display: flex;
+    justify-content: center; /* center x*/
+    align-items: center;
+}
+
+.signin_box_2 {
+    display: flex;
+    justify-content: center; /* center x*/
+    align-items: center;
+}
+
+
+.signin_form_box > div {
+    padding: 10px;
+}
+
+/* Sign in button */
+.signin_box_2_Signin_btn {
+    border: none;
+    width: 80px;
+    height: 40px;
+    background-color: #071F43;
+    border-radius: 8px;
+    color: white;
+    box-shadow: 1px 1px 10px 1px #D1D1D1;
+}
+
+.signin_box_2_Signin_btn:hover {
+    border: 1px solid white;
+    font-size: 13px;
+}
+
+/* cancel button */
+.signin_box_2_cancel_btn {
+    border: none;
+    width: 80px;
+    height: 40px;
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 1px 1px 10px 1px #D1D1D1;
+}
+
+.signin_box_2_cancel_btn:hover {
+    border: 1px solid #071F43;
+    font-size: 13px;
+}
+
+/* text area*/
+.signin_txt_box {
+    border: none;
+    width: 170px;
+    height: 30px;
+    border-radius: 3px;
+    background-color: #e2e3e8;
+    padding: 5px;
+}
+
+.signin_link a {
+    text-decoration: none;
+    margin-left: 10px;
+
+}

@@ -1,0 +1,14 @@
+#admin_dash_main_container {
+    margin-top: 60px;
+    padding: 0 100px;
+
+}
+
+.admin_detail_container {
+    background-color: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 1px 1px 10px 1px lightblue;
+
+
+}

@@ -1,0 +1,205 @@
+
+.content{
+    
+    
+    background-image: url(../images/12375.jpg);
+    width:100%;
+    height: 500px;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+
+    
+
+    font-weight: 500px;
+    color: white;
+    align-items: center;
+    justify-content: center;
+    display:flex;
+    font-size:xx-large;
+
+}
+
+.container{
+
+    align-items: center;
+    justify-content: center;
+    display:flex;
+    background-color: #f4f4f4;
+    
+}
+
+.contactDetails{
+    width: 50px;
+    flex-direction: column;
+    flex-basis: 30%;
+    border: none;
+    background-color:#fff;
+    border-radius: 12px;
+    margin-top: 60px;
+    margin-bottom: 60px;
+    padding: 40px;
+    display: flex;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    
+    
+    
+}
+.container .contactDetails .box
+{
+    position: relative;
+    padding: 20px 0;
+    display: flex;
+    
+}
+.container .contactDetails .box .icon
+{
+    min-width: 60px;
+    height: 60px;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 22px;
+    
+    
+
+}
+.container .contactDetails .box .text
+{
+    display: flex;
+    color:black;
+    font-size: 16px;
+    flex-direction: column;
+    font-weight: 300;
+
+}
+.container .contactDetails .box .text h3
+{
+    font-weight: 500;
+}
+.contactform
+{
+    
+    width:40%;
+    flex-basis: 20%;
+    border:none;
+    background-color:#fff;
+    padding:40px;
+    margin-left: 100px;
+    border-radius: 12px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+
+
+}
+.contactform h2{
+    font-size: 30px;
+    color:black;
+    font-weight: 300;
+}
+.inputbox1 input[type=text]
+{
+    position: relative;
+    width: 100%;
+    margin-top: 20px;
+    margin-right: 20px;
+    margin-bottom: 20px;
+
+    
+}
+.inputbox2 textarea
+{
+    position: relative;
+    width: 100%;
+    margin-top: 20px;
+    margin-right: 20px;
+    margin-bottom: 20px;
+    height: 80px;
+
+   
+}
+.btn input[type=submit]
+{
+    border: none;
+    width:80px;
+    height:40px;
+    background-color: #071F43;
+    border-radius: 8px;
+    color:white;
+    box-shadow: 1px 1px 10px 1px #D1D1D1;
+}
+.btn input[type=submit]:hover{
+    border: 1px solid white;
+    font-size: 13px;
+}
+.btn input[type=reset]
+{
+    border:none;
+    width:80px;
+    height:40px;
+    background-color:white;
+    border-radius: 8px;
+    box-shadow: 1px 1px 10px 1px #D1D1D1;
+}
+.btn input[type=reset]:hover
+{
+    border: 1px solid #071F43;
+    font-size:13px;
+}
+.table_content{
+    border-collapse: collapse;
+    margin-left:auto;
+   margin-right: auto;
+    min-width: 400px;
+    border-radius: 5px 5px 0 0;
+    overflow:hidden;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.15);
+    width:80%;
+    
+    
+}
+.table_content thead tr{
+    background-color: #071F43;
+    color:#ffffff;
+    text-align: center;
+    font-weight:bold;
+}
+.table_content th,
+.table_content td{
+    padding: 12px 15px;
+}
+.table_content tbody tr{
+    border-bottom: 1px solid #dddddd;
+
+}
+.table_content tbody tr:nth-of-type(even){
+    background-color: #f3f3f3;
+
+}
+.table_content tbody tr:last-of-type{
+    border-bottom: 2px solid  #071F43;
+}
+.update_btn{
+    border: none;
+    width:80px;
+    height:40px;
+    background-color: #071F43;
+    border-radius: 8px;
+    color:white;
+    box-shadow: 1px 1px 10px 1px #D1D1D1;
+}
+.delete_btn{
+    border: none;
+    width:80px;
+    height:40px;
+    background-color:white;
+    border-radius: 8px;
+    color:white;
+    box-shadow: 1px 1px 10px 1px #D1D1D1;
+}
+a{
+    color: rgb(104, 101, 101);
+    text-decoration: none;
+}
+.error{
+    color:RED;
+}

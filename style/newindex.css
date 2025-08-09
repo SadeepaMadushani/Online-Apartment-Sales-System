@@ -1,0 +1,64 @@
+.scrollarea_main_container {
+    overflow: hidden;
+    padding: 60px 100px;
+
+}
+
+.scrollarea_main_container>div{
+    margin-bottom: 30px;
+}
+
+.scrollarea_box_1{
+    display: flex;
+}
+
+.scrollarea_box_1>div{
+    width: 50vw;
+    height: 500px;
+}
+
+.scrollarea_box_1_img {
+    background-image: url("../images/section1.png");
+    background-repeat: no-repeat;
+    background-size:cover;
+    border-radius: 10px;
+    box-shadow: 1px 1px 10px 1px lightblue;
+}
+
+.scrollarea_box_1_txt {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 35px;
+    margin-left: 30px;
+}
+
+
+.scrollarea_box_2{
+    display: flex;
+}
+.scrollarea_box_2>div{
+    width: 50vw;
+    height: 500px;
+}
+
+/*scroll area box 2 */
+.scrollarea_box_2_img {
+    background-image: url("../images/section2.png");
+    background-repeat: no-repeat;
+    background-size:cover;
+    border-radius: 10px;
+    box-shadow: 1px 1px 10px 1px lightblue;
+    
+}
+
+.scrollarea_box_2_txt {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 35px;
+    margin-left: 30px;
+}
+
+
+

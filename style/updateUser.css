@@ -1,0 +1,84 @@
+
+.updateuser_main {
+    height: 100vh;
+    width: 100%;
+    display: flex;
+    justify-content: center; /* center x*/
+    align-items: center; /* center y */
+}
+
+.updateuser_container {
+    display: flex;
+    width: auto;
+    border-radius: 10px;
+    padding: 30px;
+    background-color: white;
+    box-shadow: 1px 1px 10px 1px lightblue; /* horizontal shadow,vertical shadow, shadow , shadow size */
+
+}
+
+.updateuser_container > div {
+    width: 400px;
+    padding: 10px;
+
+}
+
+.updateuser_box_1 {
+    display: flex;
+    justify-content: center; /* center x*/
+    align-items: center;
+}
+
+
+.updateuser_form_box {
+    display: flex;
+}
+
+.updateuser_form_box > div {
+    padding: 20px;
+    width: 170px;
+}
+
+.updateuser_form_box > div > div {
+    padding: 10px 0;
+}
+
+/* Sign in button */
+.updateuser_box_2_update_btn {
+    border: none;
+    width: 80px;
+    height: 40px;
+    background-color: #071F43;
+    border-radius: 8px;
+    color: white;
+    box-shadow: 1px 1px 10px 1px #D1D1D1;
+}
+
+/* cancel button */
+.updateuser_box_2_cancel_btn {
+    border: none;
+    width: 80px;
+    height: 40px;
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 1px 1px 10px 1px #D1D1D1;
+}
+
+.updateuser_txt_box {
+    border: none;
+    width: 170px;
+    height: 30px;
+    border-radius: 3px;
+    background-color: #e2e3e8;
+    padding: 5px;
+}
+
+.user_gender {
+    margin-top: 10px;
+}
+
+
+#updateuser_button {
+    display: flex;
+    justify-content: center;
+}

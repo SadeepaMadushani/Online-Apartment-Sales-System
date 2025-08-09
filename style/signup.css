@@ -1,0 +1,89 @@
+
+.signup_main {
+    height: 100vh;
+    width: 100%;
+    display: flex;
+    justify-content: center; /* center x*/
+    align-items: center; /* center y */
+}
+
+.signup_container {
+    display: flex;
+    width: auto;
+    border-radius: 10px;
+    padding: 30px;
+    background-color: white;
+    box-shadow: 1px 1px 10px 1px lightblue; /* horizontal shadow,vertical shadow, shadow , shadow size */
+
+}
+
+.signup_container > div {
+    width: 400px;
+    padding: 10px;
+
+}
+
+.signup_box_1 {
+    display: flex;
+    justify-content: center; /* center x*/
+    align-items: center;
+}
+
+
+.signup_form_box {
+    display: flex;
+}
+
+.signup_form_box > div {
+    padding: 20px;
+    width: 170px;
+}
+
+.signup_form_box > div > div {
+    padding: 10px 0;
+}
+
+/* Sign in button */
+.signup_box_2_Signup_btn {
+    border: none;
+    width: 80px;
+    height: 40px;
+    background-color: #071F43;
+    border-radius: 8px;
+    color: white;
+    box-shadow: 1px 1px 10px 1px #D1D1D1;
+}
+
+/* cancel button */
+.signup_box_2_cancel_btn {
+    border: none;
+    width: 80px;
+    height: 40px;
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 1px 1px 10px 1px #D1D1D1;
+}
+
+.signup_txt_box {
+    border: none;
+    width: 170px;
+    height: 30px;
+    border-radius: 3px;
+    background-color: #e2e3e8;
+    padding: 5px;
+}
+
+.user_gender {
+    margin-top: 10px;
+}
+
+
+#signup_button {
+    display: flex;
+    justify-content: center;
+}
+
+#signup_already_exist {
+    display: flex;
+    justify-content: center;
+}
